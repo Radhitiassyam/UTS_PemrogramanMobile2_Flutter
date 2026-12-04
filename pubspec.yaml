@@ -1,0 +1,24 @@
+name: profil_mahasiswa
+description: Aplikasi profil pribadi mahasiswa - UTS Pemrograman Mobile 2
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'   # Flutter 3.27 ke atas
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Package eksternal
+  google_fonts: ^6.2.1          # font custom (Poppins)
+  flutter_bloc: ^9.1.0          # Cubit (bonus state management)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
